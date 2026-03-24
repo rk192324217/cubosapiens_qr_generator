@@ -63,8 +63,8 @@ The styling system is built using CSS variables to support easy theming and scal
 
 ### Clone the repository
 
-git clone https://github.com/your-username/genqr.git  
-cd genqr  
+git clone https://github.com/rk192324217/cubosapiens_qr_generator.git  
+cd cubosapiens_qr_generator
 
 ### Run the application
 
