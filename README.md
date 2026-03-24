@@ -1,0 +1,1 @@
+# cubosapiens_qr_generator
